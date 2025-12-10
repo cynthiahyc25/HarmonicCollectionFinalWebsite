@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Cider – Harmonic Café</title>
+  <link rel="stylesheet" href="apple.css">
+</head>
+
+<body>
+
+  <a href="../homepage/index.html" class="order-again">Order Again</a>
+
+  <div class="image-container">
+    <img id="mainImage" src="1.png" alt="apple image">
+  </div>
+
+  <audio id="bgMusic" src="Apple.mp3" autoplay loop></audio>
+
+<script>
+
+
+  const images = [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png"
+  ];
+
+  let index = 0;
+  const img = document.getElementById('mainImage');
+  const music = document.getElementById('bgMusic');
+  let musicStarted = false;
+
+    img.addEventListener('click', () => {
+
+    index = (index + 1) % images.length;
+    img.src = images[index];
+
+    if (!musicStarted) {
+      music.currentTime = 5;  
+      music.play();
+      musicStarted = true;
+    }
+  });
+
+</script>
+
+</script>
+
+</body>
+</html>
